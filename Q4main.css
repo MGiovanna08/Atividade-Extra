@@ -1,0 +1,20 @@
+body{
+    font-family: "Arial, Helvetica, sans-serif";
+    font-size: 20px;
+}
+p {
+    text-align: center;
+    margin-top: -350px;
+}
+img{
+    width: 230px;
+    height: 380px;
+}
+.esquerda {
+    float:"left";
+    margin-right: 400px;
+}
+.direita {
+    float: "right";
+    margin-left: 400px;
+}

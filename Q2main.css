@@ -1,0 +1,10 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+ol{
+ margin-left: 30px;
+}
+fieldset{
+    width: 350px;
+    padding:20px;
+}
